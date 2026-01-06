@@ -1,2 +1,2 @@
 # PAGA
-PAGA - Plataforma de Adminstração e Gerenciamento de Assinaturas
+PAGA - Plataforma de Agendamentos e Gerenciamento de Assinaturas
